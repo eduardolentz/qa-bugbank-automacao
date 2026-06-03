@@ -1,0 +1,33 @@
+# Ambiente virtual Python
+venv/
+.venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Cache do Pytest
+.pytest_cache/
+.cache/
+
+# Relatórios de teste
+reports/
+*.html
+
+# Playwright
+playwright-report/
+test-results/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
